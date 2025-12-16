@@ -1,0 +1,49 @@
+# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln.user
+*.suo
+
+# User-specific files
+*.user
+*.userprefs
+
+# Logs
+*.log
+
+# Database
+*.mdf
+*.ldf
+*.ndf
+
+# Environment
+.env
+.env.local
+
+# Dependencies
+packages/
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# EF Core
+migrations/
+
+
+# Specifics
+StudentManagementAPI.postman_collection.json
